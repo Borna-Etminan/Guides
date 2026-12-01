@@ -44,7 +44,6 @@ Documenting my journey toward mastering development fundamentals.
 ---
 
 ## 📫 Contact me
-* 📞 Phone: +989183820252
 * ✉️ Email: borna.etminan34@gmail.com
 * 📱 Telegram: https://t.me/BornaEtminan
 * ✉️ X acount: https://x.com/BornaEtminan
